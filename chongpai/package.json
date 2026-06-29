@@ -1,0 +1,39 @@
+{
+  "name": "demo1",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 5556",
+    "dev:local": "next dev -H 127.0.0.1 -p 5555",
+    "dev:lan": "next dev -H 0.0.0.0 -p 5555",
+    "build": "next build",
+    "lint": "eslint .",
+    "start": "next start -H 0.0.0.0 -p 5555",
+    "start:local": "next start -H 127.0.0.1 -p 5555",
+    "start:lan": "next start -H 0.0.0.0 -p 5555"
+  },
+  "dependencies": {
+    "@types/file-saver": "^2.0.7",
+    "file-saver": "^2.0.5",
+    "i18next": "^26.0.4",
+    "idb": "^8.0.3",
+    "jszip": "^3.10.1",
+    "next": "^16.0.8",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-i18next": "^17.0.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^24.12.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "globals": "^17.4.0",
+    "localtunnel": "^2.0.2",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.58.0"
+  }
+}
